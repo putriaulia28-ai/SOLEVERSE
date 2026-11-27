@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Store Shoes</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav>
+        <div class="nav-container">
+            <h1 class="logo"><a href="#">SOLEVERSE</a></h1>
+            <ul>
+                <li><a href="#home">Beranda</a></li>
+                <li><a href="#katalog">Katalog</a></li>
+                <li><a href="#pemesanan">Pemesanan</a></li>
+            </ul>
+        </div>
+    </nav>
+    <section id="home" class="home-section">
+        <div class="container home-content">
+            <div class="home-text">
+                <h2>Koleksi Sepatu Gen Z</h2>
+                <p>Temukan pilihan sepatu casual, streetwear, dan brand lokal terbaik untuk menunjang aktivitas harianmu.</p>
+                <a href="#katalog" class="btn-utama">Lihat Katalog</a>
+            </div>
+            <div class="home-image">
+                <img src="logo.jpg" alt="Sepatu Casual">
+            </div>
+        </div>
+    </section>
+    <section id="katalog" class="katalog-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Katalog Produk</h2>
+                <p>Pilihan brand terkenal seperti Adidas, Raingel, Puma, New Balance, dan Compass</p>
+            </div>
+
+            <!-- Grid Produk -->
+            <div class="produk-grid">
+                <div class="produk-card">
+                    <img src="adidas.jpg" alt="Adidas">
+                    <span class="badge">Adidas</span>
+                    <h3>Adidas Samba OG</h3>
+                  <p>Sneakers bergaya retro dengan desain ramping dan tiga garis khas adidas. Cocok untuk outfit casual dan streetwear.</p>
+                    <p class="harga">Rp 1.470.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="raingel.jpg" alt="Raingel">
+                    <span class="badge">Raingel</span>
+                    <h3>Raingel Contempora</h3>
+                  <p>Sneakers dengan desain modern dan stylish, cocok untuk gaya casual anak muda.</p>
+                    <p class="harga">Rp 339.900</p>
+                </div>
+                <div class="produk-card">
+                    <img src="puma.jpg" alt="Puma">
+                    <span class="badge">Puma</span>
+                    <h3>PUMA Speedcat OG Unisex</h3>
+                  <p>Sneakers dengan desain ramping terinspirasi sepatu balap. Cocok untuk gaya streetwear dan casual modern.</p>
+                    <p class="harga">Rp 1.899.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="nb.jpg" alt="New Balance">
+                    <span class="badge">New Balance</span>
+                    <h3>New Balance 530</h3>
+                  <p>Sepatu bergaya retro running dengan desain sporty dan modern.</p>
+                    <p class="harga">Rp 1.699.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="compass.jpeg" alt="Compass">
+                    <span class="badge">Compass</span>
+                    <h3>Compass Tribune Black Gum</h3>
+                  <p>Sneakers bergaya retro dengan kombinasi suede dan mesh. Memberikan kesan modern dan premium.</p>
+                    <p class="harga">Rp 598.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="nike.jpg" alt="Nike">
+                    <span class="badge">Nike</span>
+                    <h3>Nike Dunk Low</h3>
+                  <p>Sepatu dengan desain basket klasik dengan bentuk low-cut. Cocok untuk gaya streetwear dan outfit sehari-hari.</p>
+                    <p class="harga">Rp 1.721.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="vans.jpg" alt="Vans">
+                    <span class="badge">Vans</span>
+                    <h3>Vans Old Skool</h3>
+                  <p>Sneakers ikonik dengan garis samping khas Vans. Memiliki desain klasik yang cocok untuk outfit casual dan streetwear.</p>
+                    <p class="harga">Rp 899.000</p>
+                </div>
+                <div class="produk-card">
+                    <img src="ventela.jpg" alt="Ventela">
+                    <span class="badge">Ventela</span>
+                    <h3>Ventela Public Low</h3>
+                  <p>Sneakers dengan desain klasik dan warna hitam putih natural. Cocok untuk gaya casual, sekolah, dan streetwear.</p>
+                    <p class="harga">Rp 339.000</p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    <section id="pemesanan" class="pemesanan-section">
+        <div class="container">
+            <div class="section-title">
+                <h2>Formulir Pemesanan & Alamat</h2>
+                <p>Isi data diri Anda dengan lengkap untuk pengiriman barang</p>
+            </div>
+
+            <div class="form-wrapper">
+                <form class="form-pemesanan" onsubmit="alert('Pesanan berhasil dikirim! Terima kasih telah berbelanja.'); return false;">
+                    
+                    <div class="form-group">
+                        <label>Nama Lengkap</label>
+                        <input type="text" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Nomor HP / WhatsApp</label>
+                        <input type="tel" placeholder="Contoh: 081234567890" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Pilih Sepatu</label>
+                        <select required>
+                            <option value="">-- Pilih Model --</option>
+                            <option>Adidas Samba OG - Rp 1.470.000</option>
+                            <option>Raingel Contempora - Rp 339.900</option>
+                            <option>PUMA Speedcat OG Unisex - Rp 1.899.000</option>
+                            <option>New Balance 530 - Rp 1.699.000</option>
+                            <option>Compass Tribune Black Gum - Rp 5988.000</option>
+                            <option>Nike Dunk Low - Rp 1.721.000</option>
+                            <option>Vans Old Skool - Rp 899.000</option>
+                            <option>Ventela Public Low - Rp 339.000</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Alamat Lengkap Pengiriman</label>
+                        <textarea placeholder="Nama Jalan, No. Rumah, RT/RW, Kecamatan, Kota" rows="3" required></textarea>
+                    </div>
+
+                    <button type="submit" class="btn-submit">Kirim Pesanan</button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- BAGIAN FOOTER -->
+    <footer>
+        <div class="container">
+            <p>&copy; 2026  All Rights Reserved By SOLEVERSE.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
